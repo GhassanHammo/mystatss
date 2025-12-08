@@ -1,9 +1,16 @@
+console.log("Ghassan stats");
+
 /**
  * @param {number[]} numbers an array of integers
  * @returns {number} the length of the array
  */
+
 function getLength(numbers) {
   // TODO
+  const numberArray = numbers.length;
+  // console.log(numberArray);
+  //console.log(numbers.length)
+  return numberArray;
 }
 
 /**
@@ -12,6 +19,14 @@ function getLength(numbers) {
  */
 function getSum(numbers) {
   // TODO
+
+  let totalSum = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    totalSum += numbers[i];
+    
+  }
+   return totalSum;
+ 
 }
 
 /**
@@ -20,6 +35,14 @@ function getSum(numbers) {
  */
 function getMean(numbers) {
   // TODO
+  if (numbers.length === 0) {
+    return 0; // Handle empty array to avoid division by zero
+  }
+  let sum = 0;
+  for (let i = 0; i < numbers.length; i++) {
+    sum += numbers[i];
+  }
+  return sum / numbers.length;
 }
 
 /**
@@ -28,6 +51,12 @@ function getMean(numbers) {
  */
 function getMin(numbers) {
   // TODO
+  let smallestNumber = Math.min(...numbers)
+  for (let i = 0; i < numbers.length; i++) {
+    //smallestNumber = numbers[i]
+    
+  }
+  return smallestNumber
 }
 
 /**
@@ -36,6 +65,11 @@ function getMin(numbers) {
  */
 function getMax(numbers) {
   // TODO
+  let largestNumber = Math.max(...numbers)
+  for (let i = 0; i < numbers.length; i++) {
+}
+return largestNumber
+
 }
 
 /**
@@ -44,6 +78,11 @@ function getMax(numbers) {
  */
 function getRange(numbers) {
   // TODO
+  let rang = Math.max(...numbers) - Math.min(...numbers)
+  for (let i = 0; i < numbers.length; i++) {
+
+  }
+  return rang
 }
 
 /**
@@ -52,7 +91,20 @@ function getRange(numbers) {
  */
 function getEvens(numbers) {
   // TODO
-}
+  const evenNumbers = numbers.filter(num => num % 2 === 0);
+  for (let i = 0; i < numbers.length; i++) {
+
+  }
+  return evenNumbers
+
+  }
+  
+
+
+  
+  
+
+
 
 /**
  * @param {number[]} numbers an array of integers
@@ -60,6 +112,11 @@ function getEvens(numbers) {
  */
 function getOdds(numbers) {
   // TODO
+   const oddNumbers = numbers.filter(num => num % 2 !== 0);
+  for (let i = 0; i < numbers.length; i++) {
+
+  }
+  return oddNumbers 
 }
 
 // === READ BUT DO NOT EDIT THE CODE BELOW ===
